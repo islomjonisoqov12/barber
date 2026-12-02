@@ -1,0 +1,72 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 16px 32px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.toggle,
+.toggleOn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 18px;
+  background: var(--secondary-bg);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.toggleOn {
+  background: #34c759;
+  color: #fff;
+}
+
+.summary {
+  margin: 0;
+  color: var(--hint);
+}
+
+.bigButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.bigButton {
+  padding: 22px 8px;
+  border: none;
+  border-radius: 16px;
+  background: var(--button);
+  color: var(--button-text);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bigButton:disabled {
+  opacity: 0.6;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.sectionTitle {
+  margin: 8px 0 0;
+  font-size: 18px;
+}

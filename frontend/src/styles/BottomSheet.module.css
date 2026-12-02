@@ -1,0 +1,30 @@
+.sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1100;
+  padding: 8px 16px 20px;
+  border-radius: 20px 20px 0 0;
+  background: var(--bg);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+  animation: slide-up 0.2s ease-out;
+}
+
+.handle {
+  width: 40px;
+  height: 5px;
+  margin: 0 auto 12px;
+  border-radius: 3px;
+  background: var(--hint);
+  opacity: 0.5;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

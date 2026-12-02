@@ -1,0 +1,46 @@
+.option,
+.optionActive {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: var(--secondary-bg);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.optionActive {
+  border-color: var(--button);
+}
+
+.optionMeta {
+  color: var(--hint);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--secondary-bg);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.total {
+  composes: summaryRow;
+  font-weight: 600;
+  font-size: 17px;
+}

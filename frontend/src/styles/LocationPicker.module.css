@@ -1,0 +1,7 @@
+.map {
+  height: 300px;
+  border-radius: 16px;
+  z-index: 0;
+  /* the map handles its own drags and pinches */
+  touch-action: none;
+}

@@ -1,0 +1,159 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 16px 16px 32px;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--secondary-bg);
+}
+
+.tileValue {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.tileLabel {
+  color: var(--hint);
+  font-size: 13px;
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.chartTitle {
+  margin: 0;
+  font-size: 16px;
+}
+
+.chartValue {
+  min-height: 18px;
+  margin: 0;
+  color: var(--hint);
+  font-size: 13px;
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 120px;
+  border-bottom: 1px solid var(--hint);
+}
+
+.barSlot {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.bar,
+.barActive {
+  width: 100%;
+  min-height: 2px;
+  border-radius: 4px 4px 0 0;
+  background: var(--button);
+  opacity: 0.75;
+}
+
+.barActive {
+  opacity: 1;
+}
+
+.axis {
+  display: flex;
+  justify-content: space-between;
+  color: var(--hint);
+  font-size: 11px;
+}
+
+.heatmap {
+  display: grid;
+  gap: 2px;
+  font-size: 10px;
+  color: var(--hint);
+}
+
+.cell {
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  border-radius: 3px;
+  background: var(--button);
+  cursor: pointer;
+}
+
+.cellEmpty {
+  composes: cell;
+  background: var(--secondary-bg);
+}
+
+.rowLabel {
+  display: flex;
+  align-items: center;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th,
+.table td {
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--secondary-bg);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table th {
+  color: var(--hint);
+  font-weight: 500;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filters select,
+.filters input {
+  flex: 1;
+  min-width: 120px;
+  padding: 8px;
+  border: none;
+  border-radius: 10px;
+  background: var(--secondary-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}

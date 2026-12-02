@@ -1,0 +1,39 @@
+.card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 16px;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: var(--secondary-bg);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.card:disabled {
+  opacity: 0.6;
+}
+
+.selected {
+  border-color: var(--button);
+}
+
+.icon {
+  font-size: 40px;
+}
+
+.title {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.description {
+  display: block;
+  margin-top: 4px;
+  color: var(--hint);
+  font-size: 14px;
+}

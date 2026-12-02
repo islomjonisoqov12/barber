@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    hikari:
+      # demo_seed.sql reads the admin id with current_setting(), SQL scripts cannot see env variables
+      connection-init-sql: "SET app.admin_telegram_id = '${ADMIN_TELEGRAM_ID:}'"
+  sql:
+    init:
+      data-locations: classpath:demo_seed.sql

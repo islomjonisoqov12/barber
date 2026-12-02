@@ -1,0 +1,35 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: barber
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:barber_db}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:root123}
+  jpa:
+    open-in-view: false
+    defer-datasource-initialization: true
+    hibernate:
+      ddl-auto: update
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:functions.sql
+      separator: "@@"
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+app:
+  upload-dir: ${UPLOAD_DIR:uploads}
+  webapp-url: ${WEBAPP_URL:https://unwoven-botch-passion.ngrok-free.dev}
+  telegram:
+    polling: ${BOT_POLLING:true}
+    webhook-secret: ${WEBHOOK_SECRET:}
+    bot-token: 9117719422:AAFosgVYKoZMW2bUaFPSvFZdUOTvGIV4eZc
+
+  groq:
+    api-key: ${GROQ_API_KEY:}

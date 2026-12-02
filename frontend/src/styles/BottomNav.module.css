@@ -1,0 +1,31 @@
+.spacer {
+  height: var(--bottom-nav-height);
+}
+
+.nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1300;
+  height: var(--bottom-nav-height);
+  display: flex;
+  border-top: 1px solid var(--secondary-bg);
+  background: var(--bg);
+}
+
+.tab,
+.tabActive {
+  flex: 1;
+  border: none;
+  background: none;
+  color: var(--hint);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tabActive {
+  color: var(--link);
+  font-weight: 600;
+}

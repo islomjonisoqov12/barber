@@ -1,0 +1,76 @@
+.days {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.day,
+.dayActive {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 12px;
+  background: var(--secondary-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.dayActive {
+  background: var(--button);
+  color: var(--button-text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.FREE,
+.BUSY,
+.DAY_OFF,
+.slotActive {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 4px;
+  border: 1px solid var(--button);
+  border-radius: 12px;
+  background: none;
+  color: var(--button);
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.BUSY,
+.DAY_OFF {
+  border-color: transparent;
+  background: var(--secondary-bg);
+  color: var(--hint);
+  text-decoration: line-through;
+  cursor: default;
+}
+
+.DAY_OFF {
+  text-decoration: none;
+}
+
+.dayOff {
+  font-size: 11px;
+}
+
+.slotActive {
+  background: var(--button);
+  color: var(--button-text);
+}
+
+.note {
+  margin: 0;
+  color: var(--hint);
+  font-size: 14px;
+}

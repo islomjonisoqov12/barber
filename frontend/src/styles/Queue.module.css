@@ -1,0 +1,53 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.label {
+  margin: 0;
+  color: var(--hint);
+}
+
+.bigNumber {
+  margin: 0;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.wait {
+  margin: 0;
+  font-size: 20px;
+}
+
+.leaveNow,
+.leaveLater,
+.yourTurn {
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 16px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  background: var(--secondary-bg);
+}
+
+.leaveNow {
+  background: #ffe9b3;
+  color: #5c4500;
+}
+
+.yourTurn {
+  background: #c9f2d3;
+  color: #0b5d22;
+}
+
+.note {
+  margin: 0;
+  color: var(--hint);
+  font-size: 13px;
+}

@@ -1,0 +1,93 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.label {
+  margin: 0;
+  color: var(--hint);
+  font-size: 14px;
+}
+
+.amount {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.providers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+}
+
+.click,
+.payme,
+.openBooking {
+  padding: 18px 8px;
+  border: none;
+  border-radius: 14px;
+  color: #fff;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.click {
+  background: #0095ff;
+}
+
+.payme {
+  background: #33cccc;
+}
+
+.openBooking {
+  width: 100%;
+  background: var(--button);
+  color: var(--button-text);
+  font-size: 17px;
+}
+
+.processing {
+  margin: 0;
+  padding: 18px;
+  font-size: 17px;
+  animation: pulse 0.8s ease-in-out infinite alternate;
+}
+
+.success {
+  margin: 24px 0 8px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.qr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.demo {
+  margin: 0;
+  color: var(--hint);
+  font-size: 12px;
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}

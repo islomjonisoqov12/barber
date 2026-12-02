@@ -1,0 +1,26 @@
+.static {
+  color: #ffb800;
+  letter-spacing: 1px;
+}
+
+.input {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.star,
+.starOn {
+  border: none;
+  background: none;
+  font-size: 36px;
+  line-height: 1;
+  color: var(--hint);
+  opacity: 0.4;
+  cursor: pointer;
+}
+
+.starOn {
+  color: #ffb800;
+  opacity: 1;
+}
